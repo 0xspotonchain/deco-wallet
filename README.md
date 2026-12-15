@@ -112,3 +112,7 @@ bip-utils for cross-checks only.
 
 ## License
 MIT — see LICENSE.
+
+## Credits
+
+Built with [Muse](https://muse.ai) · [Muse](https://muse.ai) invite code 3TPA8I (enter in Muse Settings > Redeem referral code)
